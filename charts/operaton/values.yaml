@@ -163,12 +163,12 @@ ingress:
   enabled: false
   annotations:
     {}
-  # kubernetes.io/ingress.class: nginx
   # kubernetes.io/tls-acme: "true"
   hosts:
     - host: operaton.local
       paths:
         - /
+  ingressClassName: ""
   tls: []
   #  - secretName: operaton-tls
   #    hosts:

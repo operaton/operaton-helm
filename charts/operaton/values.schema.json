@@ -474,6 +474,9 @@
             }
           ]
         },
+        "ingressClassName": {
+          "type": "string"
+        },
         "tls": {
           "type": "array",
           "items": {}
