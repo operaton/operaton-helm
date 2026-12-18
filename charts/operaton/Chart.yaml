@@ -3,8 +3,8 @@ name: operaton
 description: |
   Helm chart for Operaton
 type: application
-version: 1.2.2
-appVersion: 2.2.2
+version: 1.2.3
+appVersion: 2.2.3
 keywords:
   - bpm
   - bpmn
